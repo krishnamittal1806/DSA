@@ -1,24 +1,24 @@
 class Solution {
-    private boolean dfs( int node , int c , int[][] graph , int[] color){
-        color[node] = c;
-       
-       for( int it : graph[node]){
-        if(color[it] == -1){
-            if( dfs( it , 1 - color[node] , graph , color) == false) return false ;
+    private boolean dfs( int node , int col , int[] color ,int[][] graph){
+        color[node] = col;
+
+        for( int it : graph[node]){
+            if(color[it] == -1){
+                if(dfs(it , 1 - col , color , graph ) == false) return false;
+            }
+            if(color[it] == col) return false;
         }
-        else if( color[it] == color[node]) return false;
-       }
-       return true;
+        return true;
     }
+    
     public boolean isBipartite(int[][] graph) {
         int V = graph.length;
 
         int[] color = new int[V];
         Arrays.fill(color , -1);
-
-        for( int i = 0 ; i < V ; i++){
+        for( int i = 0; i < V ; i++){
             if(color[i] == -1){
-                if( dfs( i , 0 , graph , color) == false) return false;
+                if(dfs(i , 0 , color ,  graph) == false) return false;
             }
         }
         return true;
