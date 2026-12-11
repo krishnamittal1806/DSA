@@ -249,6 +249,7 @@ DSA notes and Qs.
 | [0130-surrounded-regions](https://github.com/krishnamittal1806/DSA/tree/master/0130-surrounded-regions) |
 | [0199-binary-tree-right-side-view](https://github.com/krishnamittal1806/DSA/tree/master/0199-binary-tree-right-side-view) |
 | [0200-number-of-islands](https://github.com/krishnamittal1806/DSA/tree/master/0200-number-of-islands) |
+| [0210-course-schedule-ii](https://github.com/krishnamittal1806/DSA/tree/master/0210-course-schedule-ii) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/krishnamittal1806/DSA/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0301-remove-invalid-parentheses](https://github.com/krishnamittal1806/DSA/tree/master/0301-remove-invalid-parentheses) |
 | [0542-01-matrix](https://github.com/krishnamittal1806/DSA/tree/master/0542-01-matrix) |
@@ -377,6 +378,7 @@ DSA notes and Qs.
 | [0145-binary-tree-postorder-traversal](https://github.com/krishnamittal1806/DSA/tree/master/0145-binary-tree-postorder-traversal) |
 | [0199-binary-tree-right-side-view](https://github.com/krishnamittal1806/DSA/tree/master/0199-binary-tree-right-side-view) |
 | [0200-number-of-islands](https://github.com/krishnamittal1806/DSA/tree/master/0200-number-of-islands) |
+| [0210-course-schedule-ii](https://github.com/krishnamittal1806/DSA/tree/master/0210-course-schedule-ii) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/krishnamittal1806/DSA/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/krishnamittal1806/DSA/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0257-binary-tree-paths](https://github.com/krishnamittal1806/DSA/tree/master/0257-binary-tree-paths) |
@@ -560,6 +562,7 @@ DSA notes and Qs.
 ## Graph Theory
 |  |
 | ------- |
+| [0210-course-schedule-ii](https://github.com/krishnamittal1806/DSA/tree/master/0210-course-schedule-ii) |
 | [0547-number-of-provinces](https://github.com/krishnamittal1806/DSA/tree/master/0547-number-of-provinces) |
 | [0785-is-graph-bipartite](https://github.com/krishnamittal1806/DSA/tree/master/0785-is-graph-bipartite) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/krishnamittal1806/DSA/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
@@ -616,4 +619,8 @@ DSA notes and Qs.
 |  |
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/krishnamittal1806/DSA/tree/master/0239-sliding-window-maximum) |
+## Topological Sort
+|  |
+| ------- |
+| [0210-course-schedule-ii](https://github.com/krishnamittal1806/DSA/tree/master/0210-course-schedule-ii) |
 <!---LeetCode Topics End-->
