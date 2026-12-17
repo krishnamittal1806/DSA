@@ -16,6 +16,7 @@ class Solution {
 
         Queue<Pair> q = new LinkedList<>();
         q.add( new Pair(beginWord , 1));
+        set.remove(beginWord);
 
         while( !q.isEmpty()){
             String word = q.peek().first;
@@ -25,8 +26,8 @@ class Solution {
             if( word.equals(endWord)) return dis;
 
             for( int i = 0; i < word.length() ; i++){
+                char[] replacedCharArray = word.toCharArray();
                 for(char ch = 'a' ; ch <= 'z' ; ch++){
-                    char[] replacedCharArray = word.toCharArray();
                     replacedCharArray[i] = ch;
                     String replacedWord = new String(replacedCharArray);
 
